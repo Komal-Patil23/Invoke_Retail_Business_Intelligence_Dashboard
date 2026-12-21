@@ -1,0 +1,1 @@
+Original source: Kaggle Sample Superstore. Derived analysis-ready fields: OrderDate and ShipDate parsed from source dates; UnitPrice = Sales/Quantity; Cost = Sales-Profit; ProfitMargin = Profit/Sales; ShipDays = ShipDate-OrderDate. ShipMode is the shipping method and must not be described as sales channel.

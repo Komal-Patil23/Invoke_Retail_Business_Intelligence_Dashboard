@@ -1,0 +1,1 @@
+Show the dataset source; launch `streamlit run app.py`; demonstrate date/region/category/segment/ship-mode filters; explain KPIs and sales/profit trends; compare category and regional profitability; inspect customer and shipping insights; download filtered CSV; conclude with evidence-based recommendations.
